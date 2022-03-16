@@ -69,15 +69,31 @@ _We'll be messing around in IEx, playing with function composition. Then we'll w
 -----------------------------------------------------------------------
 
 
-# Week 3: Recursion
+# Week 3: Collections Recursion
 
-_We'll be messing around in IEx, playing with function composition. Then we'll write the start of our WordChain app._
+_Finish off week2 if we ran out of time. Then show how we don't need no sinkin' loops._
 
 ### Objectives
+* Stop thinking of iteration as something you do. Instead, it is simply a transformation on the contents of something. 
+* understand map and reduce
+* write the CLI driver for WordChain
+
 
 ### Aims
+* When  working with enumerable things:
+  * show how `map` applies a function to elements of a collection
+  * show how `reduce` combines elements of a collection
+* When working with other repetitive things (such as user input, can use recursion)
 
 ### Activities
+* Show anon function notations in IEx
+* Use map on some lists
+* Show shortcut function notation equivalents
+* Sum a list with fold and explicit accumulator
+* Product --"--
+* Both sum an product using a tuple accumulator
+
+* Think about 
 
 -----------------------------------------------------------------------
 
