@@ -16,6 +16,8 @@ _No Elixir programming this week; 90% motivation. (There will be a whizzo segmen
 ### Activities
 * Paper bank simulation to illustrate race conditions
 * shortest word containing all six vowels
+* demo final app
+
 
 -----------------------------------------------------------------------
 
@@ -26,9 +28,43 @@ _We'll be messing around in IEx, playing with function composition. Then we'll w
 
 ### Objectives
 
+* Start to build an intuition about computation can be decomposed into a pipeline of small steps
+* State to think about state as something passed, not something kept
+
 ### Aims
 
+* Find and locate Elixir built-in libraries and their functions
+* Learn some Elixir syntax by using it
+* Work through the analysis of producing the trigram dictionary given a file name
+
 ### Activities
+
+* Basic IEx: Start, stop, cmd line editing
+* Tab completion, getting help
+* ~~~
+  import String
+  upcase("hello")
+  reverse("hello")
+  codepoints("hello")
+  ~~~
+* ~~~
+  codepoints(reverse(upcase("hello")))
+  ~~~
+* ~~~
+  "hello" |> upcase
+  "Hello" |> reverse
+  "hello" |> upcase |> reverse |> codepoints
+  ~~~
+
+* Exit and reenter iex. Uparrow, and it fails. Explain that you. normally write String.codepoints etc, but
+  import means you don't have to.
+
+* Start implementing trigrams. Explain what we're after: filename ->  Map<[w1,w2], w3>. Discussion of steps. 
+
+* mix new word_chain
+
+* edit code directly into lib/word_chain.ex
+
 
 -----------------------------------------------------------------------
 
@@ -70,7 +106,7 @@ _We'll be messing around in IEx, playing with function composition. Then we'll w
 
 -----------------------------------------------------------------------
 
-# Week 6: Deploy to thw Web & Wrapup
+# Week 6: Deploy to the Web & Wrapup
 
 _We'll be messing around in IEx, playing with function composition. Then we'll write the start of our WordChain app._
 
