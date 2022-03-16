@@ -17,6 +17,8 @@ _No Elixir programming this week; 90% motivation. (There will be a whizzo segmen
 * Paper bank simulation to illustrate race conditions
 * shortest word containing all six vowels
 
+-----------------------------------------------------------------------
+
 
 # Week 2: Transformation and Composition
 
@@ -27,6 +29,73 @@ _We'll be messing around in IEx, playing with function composition. Then we'll w
 ### Aims
 
 ### Activities
+
+-----------------------------------------------------------------------
+
+
+# Week 3: Recursion
+
+_We'll be messing around in IEx, playing with function composition. Then we'll write the start of our WordChain app._
+
+### Objectives
+
+### Aims
+
+### Activities
+
+-----------------------------------------------------------------------
+
+# Week 4: Maintaining State When You Can't Change Data
+
+_We'll be messing around in IEx, playing with function composition. Then we'll write the start of our WordChain app._
+
+### Objectives
+
+### Aims
+
+### Activities
+
+-----------------------------------------------------------------------
+
+# Week 5: Writing a Web Application
+
+_We'll be messing around in IEx, playing with function composition. Then we'll write the start of our WordChain app._
+
+### Objectives
+
+### Aims
+
+### Activities
+
+
+-----------------------------------------------------------------------
+
+# Week 6: Deploy to thw Web & Wrapup
+
+_We'll be messing around in IEx, playing with function composition. Then we'll write the start of our WordChain app._
+
+### Objectives
+
+### Aims
+
+### Activities
+
+-----------------------------------------------------------------------
+
+# Week 2: Transformation and Composition
+
+_We'll be messing around in IEx, playing with function composition. Then we'll write the start of our WordChain app._
+
+### Objectives
+
+### Aims
+
+### Activities
+
+
+-----------------------------------------------------------------------
+
+
 
 
 ### Flow
