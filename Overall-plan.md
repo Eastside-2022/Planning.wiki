@@ -1,7 +1,10 @@
 # Week 1
 
+_No Elixir programming this week; 90% motivation. (There will be a whizzo segment of shell pipeline magic._
+ 
 ### Objectives
 * get to know each other
+* outline what's coming in course
 * understand and differentiate the terms *procedural*, *object-oriented*, and *functional* programming
 * appreciate the power of function composition
 * understand motivation for immutable data
@@ -15,7 +18,15 @@
 * shortest word containing all six vowels
 
 
-# Week 2
+# Week 2: Transformation and Composition
+
+_We'll be messing around in IEx, playing with function composition. Then we'll write the start of our WordChain app._
+
+### Objectives
+
+### Aims
+
+### Activities
 
 
 ### Flow
