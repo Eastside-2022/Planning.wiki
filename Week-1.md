@@ -121,6 +121,60 @@ String.reverse("hello")
 "hello" |> String.reverse |> String.capitalize
 ~~~
 
+~~~ elixir
+w1
+|> Enum.filter(fn w -> String.contains?(w, "CAT") end)
+|> Enum.filter(fn w -> String.contains?(w, "DOG") end)
+~~~
+
+~~~ elixir
+"words.txt"
+|> File.stream!
+|> Enum.map(fn w -> Strimg.trim(w) end)
+|> Enum.filter(fn w -> String.contains?(w, "CAT") end)
+|> Enum.filter(fn w -> String.contains?(w, "DOG") end)
+~~~
+
+* Still too verbose?
+
+`fn w -> String.trim(w) end`   can be written  `&String.trim/1'
+
+* annotate
+
+
+~~~ elixir
+"words.txt"
+|> File.stream!
+|> Enum.map(&String.trim/1)
+|> Enum.filter(fn w -> String.contains?(w, "CAT") end)
+|> Enum.filter(fn w -> String.contains?(w, "DOG") end)
+~~~
+
+* still to verbose?
+
+`fn w -> String.contains(w, "CAT") end` is `&String.contains(&1, "CAT")`
+
+~~~ elixir
+"words.txt"
+|> File.stream!
+|> Enum.map(&String.trim/1)
+|> Enum.filter(&String.contains?(&1, "CAT"))
+|> Enum.filter(&String.contains?(&1, "DOG"))
+~~~
+
+* still too verbose?
+
+~~~
+import String
+import Enum
+
+"words.txt"
+|> File.stream!
+|> map(&trim/1)
+|> filter(&contains?(&1, "CAT"))
+|> filter(&contains?(&1, "DOG"))
+~~~
+
 
 
 
