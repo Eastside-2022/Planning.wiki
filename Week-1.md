@@ -4,28 +4,28 @@
 
 * download words.txt
 * open IEx
-** editing
-** tab completion
-** getting help
+  * editing
+  * tab completion
+  * getting help
 
    ~~~ elixir
    iex> words = File.stream!("words.txt")   
    ~~~
 
-** how many words?
+  * how many words?
 
    ~~~ elixir
    iex> Enum.count(words)
    279496
    ~~~
 
-** show me some
+ * show me some
    ~~~ elixir
    iex> Enum.take(words, 4)
    ["AA\n", "AAH\n", "AAHED\n", "AAHING\n"]
    ~~~
 
-** give me a random word
+ * give me a random word
    ~~~ elixir
    iex> Enum.random(words)
    "NOONERS\n"
@@ -35,7 +35,7 @@
    "TRICYCLERS\n"
    ~~~
 
-** what's with the "\n"?
+ * what's with the "\n"?
 
    ~~~ elixir
    iex> name = IO.gets "What's your name: "
@@ -90,10 +90,11 @@ iex> words = Enum.map(...)
 
 ~~~  elixir
 iex> Enum.find(w1, fn w -> String.contains?(w, "MNOP") end)
-~~~
+
 
 iex> Enum.filter(w1, fn w -> String.contains?(w, "CAT") end)
 iex> Enum.filter(w1, fn w -> String.contains?(w, "DOG") end)
+~~~
 
 * contains both
 
