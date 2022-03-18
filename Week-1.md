@@ -175,8 +175,48 @@ import Enum
 |> filter(&contains?(&1, "DOG"))
 ~~~
 
+* `map` creates a new collection of the same shape as an existing collection
 
+## Part 2: reduce
 
+* How do we sum a list of numbers
+
+~~~ elixir
+iex> [1,2,3,4] |> Enum.reduce(fn (value, sum) -> value + sum end)
+10
+iex> [1,2,3,4] |> Enum.reduce(0, fn (value, sum) -> value + sum end)
+10
+iex> [1,2,3,4] |> Enum.reduce(1, fn (value, sum) -> value * sum end)
+24
+~~~
+
+* annotate
+
+~~~ elixir
+iex> [5,2,8,1,9,3,5,8] |> Enum.reduce(0, fn (value, sum) -> max(value, sum) end)
+9
+iex> [5,2,8,1,9,3,5,8] |> Enum.reduce(0, &max/2)            
+~~~
+
+but
+
+~~~ elixir
+iex> [-3, -1, -2, ] |> Enum.reduce(0, &max/2)   
+0
+~~~
+
+Use form that takes first element as initial accumulator
+
+~~~ elixir
+iex> [-3, -1, -2, ] |> Enum.reduce(&max/2)   
+-1
+~~~
+                    
+~~~ elixir
+iex> [5,2,8,1,9,3,5,8] |> Enum.reduce(&+/2)                                  
+41
+iex> [5,2,8,1,9,3,5,8] |> Enum.reduce(&*/2) 
+~~~
 
 
 
